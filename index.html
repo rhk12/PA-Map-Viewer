@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pennsylvania DECA Schools Explorer</title>
+    <meta name="description" content="Interactive map viewer for Pennsylvania school districts and DECA chapters.">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <header class="app-header">
+            <div class="header-content">
+                <img src="DECA_Logo.png" alt="DECA Logo" class="header-logo">
+                <div class="header-text">
+                    <h1>Pennsylvania DECA Schools</h1>
+                    <p>Interactive Map Viewer</p>
+                </div>
+            </div>
+        </header>
+        
+        <main class="app-container">
+            <section class="map-section">
+                <div id="map"></div>
+                <div class="map-footer">
+                    <button id="back-region-btn" class="secondary-btn hidden">Back to Region</button>
+                    <button id="reset-map-btn" class="primary-btn">Reset Map</button>
+                </div>
+            </section>
+            
+            <section class="data-section">
+                <div class="table-header">
+                    <h2 id="table-title">All Schools</h2>
+                </div>
+                <div class="table-container">
+                    <table id="schools-table">
+                        <thead>
+                            <tr>
+                                <th>School Name</th>
+                                <th>District</th>
+                                <th>Address</th>
+                                <th>DECA President</th>
+                                <th>DECA Advisor</th>
+                                <th>Advisor Email</th>
+                            </tr>
+                        </thead>
+                        <tbody id="schools-tbody">
+                            <!-- Rows populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
